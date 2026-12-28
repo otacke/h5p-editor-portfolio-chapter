@@ -123,7 +123,7 @@ export default class PortfolioChapter {
       .querySelector('.field-name-extraTitle .h5peditor-label');
 
     if (titleField) {
-      titleField.innerHTML = this.dictionary.get('l10n.chapterTitle');
+      titleField.innerText = this.dictionary.get('l10n.chapterTitle');
     }
 
     const titleInput = editorContainer
